@@ -10,7 +10,7 @@ M.Sc. Data Science student at Dhirubhai Ambani University, with a B.Sc. in Mathe
 ## Projects
 
 - [screen-time-sleep-analysis](https://github.com/VrundaJoshi25/screen-time-sleep-analysis): Stratified survey study (n = 30) testing whether screen time predicts sleep duration, with SLR/MLR models, full assumption diagnostics, and an honestly reported null result
-- [heart-disease-tableau-dashboard](https://github.com/VrundaJoshi25/heart-disease-tableau-dashboard): Interactive Tableau dashboard exploring high-risk patient groups in a public heart-disease dataset
+- [heart-disease-tableau-dashboard](https://github.com/VrundaJoshi25/heart-disease-tableau-dashboard): Interactive Tableau analysis of a 1,025-patient clinical dataset, finding that heart-disease risk signals shift by gender and that no single test is sufficient alone
 
 ## Tools
 

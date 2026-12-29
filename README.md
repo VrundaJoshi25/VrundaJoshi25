@@ -1,6 +1,6 @@
 # Namaste 🙏
 
-# About me 
+## About me 
  
 I'm Vrunda and I'm currently pursuing an M.Sc. in Data Science, with an academic background in Mathematics.
 
